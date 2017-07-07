@@ -2,3 +2,12 @@
 
 Here within I will document the the code and summarize important papers and concepts.
 
+
+***
+### Table of Contents
+
+1. [Reference Guide]
+2. [Papers]
+3. [Miscellaneous]
+
+***
